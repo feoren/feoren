@@ -24,13 +24,13 @@ Website: [hangar.feoren.com](https://hangar.feoren.com)
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/feoren/hangar"><img src="assets/logos/hangar.svg" width="112" height="112" alt="Hangar logo"></a></td>
-    <td><h3><a href="https://github.com/feoren/hangar">Hangar</a></h3><sub>✅ <a href="https://github.com/feoren/hangar/releases/latest">v0.16.0</a> · Windows, Linux</sub></td>
+    <td><h3><a href="https://github.com/feoren/hangar">Hangar</a></h3><sub>✅ <a href="https://github.com/feoren/hangar/releases/latest">v0.17.0</a> · Windows, Linux</sub></td>
     <td>Run AI coding agents as a team: see live which agent each teammate runs and which files it changes, reserve tasks, get warned before agents collide and share end-to-end encrypted notes. Claude Code, Codex CLI, Gemini CLI, Aider and any terminal in one window, with sessions that survive restarts, signed auto-updates and 12 languages.</td>
     <td>Rust · Tauri 2 · React · TypeScript</td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/feoren/hangar-server"><img src="assets/logos/hangar-server.svg" width="112" height="112" alt="Hangar Server logo"></a></td>
-    <td><h3><a href="https://github.com/feoren/hangar-server">Hangar Server</a></h3><sub>✅ <a href="https://github.com/feoren/hangar-server/releases/latest">v0.8.0</a> · Docker</sub></td>
+    <td><h3><a href="https://github.com/feoren/hangar-server">Hangar Server</a></h3><sub>✅ <a href="https://github.com/feoren/hangar-server/releases/latest">v0.8.1</a> · Docker</sub></td>
     <td>The team server behind Hangar: relays live presence, task reservations, file claims and end-to-end encrypted notes between AI coding agents and their teammates, without holding any keys. Self-hostable with one command on a 1 GB server, free for one person.</td>
     <td>Rust · axum · SQLite · Docker</td>
   </tr>
