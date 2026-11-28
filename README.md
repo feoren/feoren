@@ -17,31 +17,31 @@ Website: [hangar.feoren.com](https://hangar.feoren.com)
 
 <table>
   <tr>
-    <th width="140"></th>
+    <th width="124"></th>
     <th width="190" align="left">Project</th>
     <th width="360" align="left">What it is</th>
     <th width="150" align="left">Built with</th>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/feoren/hangar"><img src="assets/logos/hangar.svg" width="128" height="128" alt="Hangar logo"></a></td>
+    <td align="center"><a href="https://github.com/feoren/hangar"><img src="assets/logos/hangar.svg" width="112" height="112" alt="Hangar logo"></a></td>
     <td><h3><a href="https://github.com/feoren/hangar">Hangar</a></h3><sub>✅ <a href="https://github.com/feoren/hangar/releases/latest">v0.16.0</a> · Windows, Linux</sub></td>
     <td>Run AI coding agents as a team: see live which agent each teammate runs and which files it changes, reserve tasks, get warned before agents collide and share end-to-end encrypted notes. Claude Code, Codex CLI, Gemini CLI, Aider and any terminal in one window, with sessions that survive restarts, signed auto-updates and 12 languages.</td>
     <td>Rust · Tauri 2 · React · TypeScript</td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/feoren/hangar-server"><img src="assets/logos/hangar-server.svg" width="128" height="128" alt="Hangar Server logo"></a></td>
+    <td align="center"><a href="https://github.com/feoren/hangar-server"><img src="assets/logos/hangar-server.svg" width="112" height="112" alt="Hangar Server logo"></a></td>
     <td><h3><a href="https://github.com/feoren/hangar-server">Hangar Server</a></h3><sub>✅ <a href="https://github.com/feoren/hangar-server/releases/latest">v0.8.0</a> · Docker</sub></td>
     <td>The team server behind Hangar: relays live presence, task reservations, file claims and end-to-end encrypted notes between AI coding agents and their teammates, without holding any keys. Self-hostable with one command on a 1 GB server, free for one person.</td>
     <td>Rust · axum · SQLite · Docker</td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/feoren/hangar-note"><img src="assets/logos/hangar-note.svg" width="128" height="128" alt="Hangar Note logo"></a></td>
+    <td align="center"><a href="https://github.com/feoren/hangar-note"><img src="assets/logos/hangar-note.svg" width="112" height="112" alt="Hangar Note logo"></a></td>
     <td><h3><a href="https://github.com/feoren/hangar-note">Hangar Note</a></h3><sub>✅ <a href="https://github.com/feoren/hangar-note/releases/latest">v0.2.0</a> · Windows</sub></td>
     <td>Hangar's notes in their own app: private and project notes in live-styled Markdown, eight colors as categories, one search for all notes, and any note on the desktop as a sticky note. Notes kept with Hangar Drive are marked with a small cloud.</td>
     <td>Rust · Tauri 2 · React · TypeScript · CodeMirror 6</td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/feoren/hangar-drive"><img src="assets/logos/hangar-drive.svg" width="128" height="128" alt="Hangar Drive logo"></a></td>
+    <td align="center"><a href="https://github.com/feoren/hangar-drive"><img src="assets/logos/hangar-drive.svg" width="112" height="112" alt="Hangar Drive logo"></a></td>
     <td><h3><a href="https://github.com/feoren/hangar-drive">Hangar Drive</a></h3><sub>🧪 <a href="https://github.com/feoren/hangar-drive/releases/latest">v0.1.0 beta</a> · Windows, Docker</sub></td>
     <td>End-to-end encrypted file sync with a Windows app and a server you host yourself with Docker: folders stay in sync across your computers, files are encrypted on the device before they leave, and the server keeps earlier versions and a trash for 30 days.</td>
     <td>Rust · Tauri 2 · axum · SQLite · React · TypeScript · Docker</td>
@@ -56,19 +56,19 @@ Built and run by me, from the server to the last pixel.
 
 <table>
   <tr>
-    <th width="140"></th>
+    <th width="124"></th>
     <th width="190" align="left">Website</th>
     <th width="360" align="left">What it is</th>
     <th width="150" align="left">Built with</th>
   </tr>
   <tr>
-    <td align="center"><a href="https://www.feoren.com"><img src="assets/logos/feoren-com.svg" width="128" height="128" alt="feoren.com icon"></a></td>
+    <td align="center"><a href="https://www.feoren.com"><img src="assets/logos/feoren-com.svg" width="112" height="112" alt="feoren.com icon"></a></td>
     <td><h3><a href="https://www.feoren.com">feoren.com</a></h3><sub>✅ Live</sub></td>
     <td>My personal website: an animated ASCII city and pixel sea drawn on a single canvas from colored characters, new on every visit. 14 languages, many easter eggs.</td>
     <td>PHP 8 (no framework) · Vite · Tailwind CSS · MariaDB</td>
   </tr>
   <tr>
-    <td align="center"><a href="https://www.circkool.com"><img src="assets/logos/circkool-com.png" width="128" height="128" alt="circkool.com icon"></a></td>
+    <td align="center"><a href="https://www.circkool.com"><img src="assets/logos/circkool-com.png" width="112" height="112" alt="circkool.com icon"></a></td>
     <td><h3><a href="https://www.circkool.com">circkool.com</a></h3><sub>✅ Live</sub></td>
     <td>Home of my dark fantasy series: reading sample, newsletter, reader accounts with passkeys, and two Discord bots fed from an admin area.</td>
     <td>PHP 8 · React islands · Tailwind CSS · Node.js (discord.js)</td>
