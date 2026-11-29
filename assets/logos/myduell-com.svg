@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>myduell.com icon: football</title>
+  <rect width="256" height="256" rx="56" fill="#141a24" />
+  <circle cx="128" cy="128" r="76" fill="#f2f4f7" />
+  <g stroke="#141a24" stroke-width="7" stroke-linecap="round">
+    <path d="M128 98V52M156.5 118.7L200.3 104.5M145.6 152.3L172.7 189.5M110.4 152.3L83.3 189.5M99.5 118.7L55.7 104.5" />
+  </g>
+  <path d="M128 98L156.5 118.7L145.6 152.3H110.4L99.5 118.7Z" fill="#141a24" />
+  <circle cx="128" cy="128" r="76" fill="none" stroke="#2ea043" stroke-width="6" />
+</svg>

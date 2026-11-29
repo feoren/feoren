@@ -70,34 +70,44 @@ Built and run by me, from the server to the last pixel.
 
 <table>
   <tr>
-    <th width="124"></th>
-    <th width="190" align="left">Website</th>
-    <th width="360" align="left">What it is</th>
-    <th width="150" align="left">Built with</th>
+    <td width="50%" valign="top" align="center">
+      <br>
+      <a href="https://www.feoren.com"><img src="assets/logos/feoren-com.svg" width="96" height="96" alt="feoren.com icon"></a>
+      <h3><a href="https://www.feoren.com">feoren.com</a></h3>
+      <img src="https://img.shields.io/badge/live-2ea043?style=flat-square" alt="Live">
+      <p>My personal website: an animated ASCII city and pixel sea drawn on a single canvas from colored characters, new on every visit. 14 languages, many easter eggs.</p>
+      <sub>PHP 8 (no framework) · Vite · Tailwind CSS · MariaDB</sub>
+      <br><br>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <br>
+      <a href="https://www.circkool.com"><img src="assets/logos/circkool-com.png" width="96" height="96" alt="circkool.com icon"></a>
+      <h3><a href="https://www.circkool.com">circkool.com</a></h3>
+      <img src="https://img.shields.io/badge/live-2ea043?style=flat-square" alt="Live">
+      <p>Home of my dark fantasy series: reading sample, newsletter, reader accounts with passkeys, and two Discord bots fed from an admin area.</p>
+      <sub>PHP 8 · React islands · Tailwind CSS · Node.js (discord.js)</sub>
+      <br><br>
+    </td>
   </tr>
   <tr>
-    <td align="center"><a href="https://www.feoren.com"><img src="assets/logos/feoren-com.svg" width="112" height="112" alt="feoren.com icon"></a></td>
-    <td><h3><a href="https://www.feoren.com">feoren.com</a></h3><sub>✅ Live</sub></td>
-    <td>My personal website: an animated ASCII city and pixel sea drawn on a single canvas from colored characters, new on every visit. 14 languages, many easter eggs.</td>
-    <td>PHP 8 (no framework) · Vite · Tailwind CSS · MariaDB</td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://www.circkool.com"><img src="assets/logos/circkool-com.png" width="112" height="112" alt="circkool.com icon"></a></td>
-    <td><h3><a href="https://www.circkool.com">circkool.com</a></h3><sub>✅ Live</sub></td>
-    <td>Home of my dark fantasy series: reading sample, newsletter, reader accounts with passkeys, and two Discord bots fed from an admin area.</td>
-    <td>PHP 8 · React islands · Tailwind CSS · Node.js (discord.js)</td>
-  </tr>
-  <tr>
-    <td align="center">⚽</td>
-    <td><h3><a href="https://www.myduell.com">myduell.com</a></h3><sub>🚧 In progress</sub></td>
-    <td>A portal for football prediction leagues: scoring, rankings, knockout and league phases, Stripe payments and web push.</td>
-    <td>PHP 8 · Vite · Tailwind CSS · MariaDB · Playwright</td>
-  </tr>
-  <tr>
-    <td align="center">🎲</td>
-    <td><h3><a href="https://www.lottique.com">lottique.com</a></h3><sub>🚧 In progress</sub></td>
-    <td>Lottery analytics for Lotto 6aus49 and Eurojackpot: automatic draw import, statistics and charts rendered on the server.</td>
-    <td>PHP 8 · Bootstrap 5 · MariaDB</td>
+    <td width="50%" valign="top" align="center">
+      <br>
+      <a href="https://www.myduell.com"><img src="assets/logos/myduell-com.svg" width="96" height="96" alt="myduell.com icon"></a>
+      <h3><a href="https://www.myduell.com">myduell.com</a></h3>
+      <img src="https://img.shields.io/badge/in%20progress-d29922?style=flat-square" alt="In progress">
+      <p>A portal for football prediction leagues: scoring, rankings, knockout and league phases, Stripe payments and web push.</p>
+      <sub>PHP 8 · Vite · Tailwind CSS · MariaDB · Playwright</sub>
+      <br><br>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <br>
+      <a href="https://www.lottique.com"><img src="assets/logos/lottique-com.svg" width="96" height="96" alt="lottique.com icon"></a>
+      <h3><a href="https://www.lottique.com">lottique.com</a></h3>
+      <img src="https://img.shields.io/badge/in%20progress-d29922?style=flat-square" alt="In progress">
+      <p>Lottery analytics for Lotto 6aus49 and Eurojackpot: automatic draw import, statistics and charts rendered on the server.</p>
+      <sub>PHP 8 · Bootstrap 5 · MariaDB</sub>
+      <br><br>
+    </td>
   </tr>
 </table>
 
