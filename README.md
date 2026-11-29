@@ -42,8 +42,8 @@ Website: [hangar.feoren.com](https://hangar.feoren.com)
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/feoren/hangar-drive"><img src="assets/logos/hangar-drive.svg" width="112" height="112" alt="Hangar Drive logo"></a></td>
-    <td><h3><a href="https://github.com/feoren/hangar-drive">Hangar Drive</a></h3><sub>🧪 <a href="https://github.com/feoren/hangar-drive/releases/latest">v0.1.0 beta</a> · Windows, Docker</sub></td>
-    <td>End-to-end encrypted file sync with a Windows app and a server you host yourself with Docker: folders stay in sync across your computers, files are encrypted on the device before they leave, and the server keeps earlier versions and a trash for 30 days.</td>
+    <td><h3><a href="https://github.com/feoren/hangar-drive">Hangar Drive</a></h3><sub>🧪 <a href="https://github.com/feoren/hangar-drive/releases/latest">v0.2.0 beta</a> · Windows, Docker</sub></td>
+    <td>End-to-end encrypted file sync with a Windows app and a server you host yourself with Docker: folders stay in sync across your computers, files are encrypted on the device before they leave, and the server keeps earlier versions and a trash for 30 days. Folders sort into groups shown as tabs, Hangar can propose project folders to sync, and Git repositories are never synced.</td>
     <td>Rust · Tauri 2 · axum · SQLite · React · TypeScript · Docker</td>
   </tr>
 </table>
