@@ -23,8 +23,8 @@ Website: [hangar.feoren.com](https://hangar.feoren.com)
       <h3><a href="https://github.com/feoren/hangar">Hangar</a></h3>
       <a href="https://github.com/feoren/hangar/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar?style=flat-square&label=beta&color=d29922" alt="Latest Hangar beta release"></a>
       <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Linux-30363d?style=flat-square" alt="Windows and Linux">
-      <p>Run AI coding agents as a team: see live which agent each teammate runs and which files it changes, reserve tasks, get warned before agents collide and share end-to-end encrypted notes. Claude Code, Codex CLI, Gemini CLI, Aider and any terminal in one window, with sessions that survive restarts, signed auto-updates and 12 languages.</p>
-      <sub>Rust · Tauri 2 · React · TypeScript</sub>
+      <p>Run AI coding agents as a team: see live which agent each teammate runs and which files it changes, reserve tasks, get warned before collisions and share end-to-end encrypted notes. Claude Code, Codex CLI, Gemini CLI and 20+ other agents in one window, each with the model and effort you pick, local models included, plus GitHub issues to worktree sessions, signed auto-updates and 12 languages.</p>
+      <sub>Rust · Tauri 2 · React · TypeScript · xterm.js</sub>
       <br><br>
     </td>
     <td width="50%" valign="top" align="center">
@@ -32,8 +32,8 @@ Website: [hangar.feoren.com](https://hangar.feoren.com)
       <a href="https://github.com/feoren/hangar-server"><img src="assets/logos/hangar-server.svg" width="96" height="96" alt="Hangar Server logo"></a>
       <h3><a href="https://github.com/feoren/hangar-server">Hangar Server</a></h3>
       <a href="https://github.com/feoren/hangar-server/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar-server?style=flat-square&label=beta&color=d29922" alt="Latest Hangar Server beta release"></a>
-      <img src="https://img.shields.io/badge/Docker-30363d?style=flat-square" alt="Docker">
-      <p>The team server behind Hangar: relays live presence, task reservations, file claims and end-to-end encrypted notes between AI coding agents and their teammates, without holding any keys. Self-hostable with one command on a 1 GB server, free for one person.</p>
+      <img src="https://img.shields.io/badge/Linux%20%C2%B7%20Docker-30363d?style=flat-square" alt="Linux and Docker">
+      <p>The team server behind Hangar: relays live presence, task reservations, file claims, shared notes and decisions between AI coding agents and their teammates, end-to-end encrypted, so the server holds no keys. One-command install with HTTPS on a 1 GB server, with or without Docker; free for one person.</p>
       <sub>Rust · axum · SQLite · Docker</sub>
       <br><br>
     </td>
@@ -45,7 +45,7 @@ Website: [hangar.feoren.com](https://hangar.feoren.com)
       <h3><a href="https://github.com/feoren/hangar-note">Hangar Note</a></h3>
       <a href="https://github.com/feoren/hangar-note/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar-note?style=flat-square&label=beta&color=d29922" alt="Latest Hangar Note beta release"></a>
       <img src="https://img.shields.io/badge/Windows-30363d?style=flat-square" alt="Windows">
-      <p>Hangar's notes in their own app: private and project notes in live-styled Markdown, eight colors as categories, one search for all notes, and any note on the desktop as a sticky note. Notes kept with Hangar Drive are marked with a small cloud.</p>
+      <p>Hangar's notes in their own app: private, project and encrypted shared project notes (for you alone or your team through Hangar) in live-styled Markdown, with categories, links, earlier versions and a quick search from anywhere. Any note goes on the desktop as a sticky note or to an agent session in Hangar, and updates come in one click.</p>
       <sub>Rust · Tauri 2 · React · TypeScript · CodeMirror 6</sub>
       <br><br>
     </td>
@@ -55,7 +55,7 @@ Website: [hangar.feoren.com](https://hangar.feoren.com)
       <h3><a href="https://github.com/feoren/hangar-drive">Hangar Drive</a></h3>
       <a href="https://github.com/feoren/hangar-drive/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar-drive?style=flat-square&label=beta&color=d29922" alt="Latest Hangar Drive beta release"></a>
       <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Docker-30363d?style=flat-square" alt="Windows and Docker">
-      <p>End-to-end encrypted file sync with a Windows app and a server you host yourself with Docker: files are encrypted on the device before they leave, and the server keeps earlier versions and a trash for 30 days. Folders sort into groups shown as tabs, Hangar can propose project folders to sync, and Git repositories are never synced.</p>
+      <p>End-to-end encrypted file sync with a Windows app and a server you host yourself with Docker: files are encrypted on the device before they leave, and the server keeps earlier versions and a trash for 30 days. Build output such as node_modules can be left out per device, files that suddenly look encrypted (ransomware) are held back instead of uploaded, and a Git repository's <code>.git</code> directory is never synced.</p>
       <sub>Rust · Tauri 2 · axum · SQLite · React · TypeScript · Docker</sub>
       <br><br>
     </td>
