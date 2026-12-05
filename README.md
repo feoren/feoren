@@ -32,8 +32,8 @@ Website: [hangar.feoren.com](https://hangar.feoren.com)
       <a href="https://github.com/feoren/hangar-server"><img src="assets/logos/hangar-server.svg" width="96" height="96" alt="Hangar Server logo"></a>
       <h3><a href="https://github.com/feoren/hangar-server">Hangar Server</a></h3>
       <a href="https://github.com/feoren/hangar-server/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar-server?style=flat-square&label=beta&color=d29922" alt="Latest Hangar Server beta release"></a>
-      <img src="https://img.shields.io/badge/Linux%20%C2%B7%20Docker-30363d?style=flat-square" alt="Linux and Docker">
-      <p>The team server behind Hangar: relays live presence, task reservations, file claims, shared notes and decisions between AI coding agents and their teammates, end-to-end encrypted, so the server holds no keys. One-command install with HTTPS on a 1 GB server, with or without Docker; free for one person.</p>
+      <img src="https://img.shields.io/badge/Linux%20%C2%B7%20Docker%20%C2%B7%20Unraid-30363d?style=flat-square" alt="Linux, Docker and Unraid">
+      <p>The team server behind Hangar: relays live presence, task reservations, file claims, shared notes and decisions between AI coding agents and their teammates, end-to-end encrypted, so the server holds no keys. Install it on a Linux server with one command and HTTPS, as a Docker Compose or Portainer stack, from an Unraid template or as a Docker image behind your own reverse proxy; 1 GB of memory is enough, and it is free for one person.</p>
       <sub>Rust · axum · SQLite · Docker</sub>
       <br><br>
     </td>
