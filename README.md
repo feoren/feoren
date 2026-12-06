@@ -1,4 +1,4 @@
-### Hi, I'm Feoren 👋
+### Hi, I'm Feo 👋
 
 **Senior full-stack developer.** From code to infrastructure: development, servers,
 networking and IT security in one person, plus AI automation and local AI on my own hardware.
