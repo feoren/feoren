@@ -46,7 +46,7 @@ Website: [hangar.feoren.com](https://hangar.feoren.com)
       <a href="https://github.com/feoren/hangar-note/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar-note?style=flat-square&label=beta&color=d29922" alt="Latest Hangar Note beta release"></a>
       <img src="https://img.shields.io/badge/Windows-30363d?style=flat-square" alt="Windows">
       <p>Hangar's notes in their own app: private, project and encrypted shared project notes (for you alone or your team through Hangar) in live-styled Markdown, with categories, backlinks, syntax-colored code, earlier versions, a note per Git branch and a filtered search from anywhere. Import a Markdown folder such as an Obsidian vault, and send any note to the desktop as a sticky note or to an agent session in Hangar.</p>
-      <p><a href="https://github.com/feoren/hangar-note/releases/download/v0.7.0/hangar-note-0.7.0-video.mp4">▶ Watch the 75-second video</a></p>
+      <p><a href="https://hangar.feoren.com/videos/note-0.7.0.mp4">▶ Watch the 75-second video</a></p>
       <sub>Rust · Tauri 2 · React · TypeScript · CodeMirror 6</sub>
       <br><br>
     </td>
