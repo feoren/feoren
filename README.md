@@ -57,7 +57,7 @@ Website: [hangar.feoren.com](https://hangar.feoren.com)
       <h3><a href="https://github.com/feoren/hangar-drive">Hangar Drive</a></h3>
       <a href="https://github.com/feoren/hangar-drive/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar-drive?style=flat-square&label=beta&color=d29922" alt="Latest Hangar Drive beta release"></a>
       <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Docker-30363d?style=flat-square" alt="Windows and Docker">
-      <p>End-to-end encrypted file sync with a Windows app and a server you host yourself with Docker: files are encrypted on the device before they leave, and the server keeps earlier versions and a trash for 30 days. Build output such as node_modules can be left out per device, files that suddenly look encrypted (ransomware) are held back instead of uploaded, and a Git repository's <code>.git</code> directory is never synced.</p>
+      <p>End-to-end encrypted file sync with a Windows app and a server you host yourself with Docker: files are encrypted on the device before they leave, and the server keeps earlier versions and a trash for 30 days. Build output such as node_modules can be left out per device, files that suddenly look encrypted (ransomware) are held back instead of uploaded, and a Git repository's <code>.git</code> directory is never synced. Reach earlier versions with a right-click in Explorer and compare two versions of a file side by side.</p>
       <sub>Rust · Tauri 2 · axum · SQLite · React · TypeScript · Docker</sub>
       <br><br>
     </td>
