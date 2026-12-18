@@ -11,8 +11,8 @@ the last pixel.
 
 ### 🛩️ The Hangar family
 
-Desktop apps and a team server for working with AI coding agents, built to fit together. The
-desktop apps are open source under the MIT license.
+Desktop apps, a team server for working with AI coding agents and a self-hosted backup system,
+built to fit together. The desktop apps and Hangar Backup are open source under the MIT license.
 Website: [hangar.feoren.com](https://hangar.feoren.com)
 
 <table>
@@ -60,6 +60,20 @@ Website: [hangar.feoren.com](https://hangar.feoren.com)
       <p>End-to-end encrypted file sync with a Windows app and a server you host yourself with Docker: files are encrypted on the device before they leave, and the server keeps earlier versions and a trash for 30 days. Build output such as node_modules can be left out per device, files that suddenly look encrypted (ransomware) are held back instead of uploaded, and a Git repository's <code>.git</code> directory is never synced. Reach earlier versions with a right-click in Explorer and compare two versions of a file side by side.</p>
       <sub>Rust · Tauri 2 · axum · SQLite · React · TypeScript · Docker</sub>
       <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <br>
+      <a href="https://github.com/feoren/hangar-backup"><img src="assets/logos/hangar-backup.svg" width="96" height="96" alt="Hangar Backup logo"></a>
+      <h3><a href="https://github.com/feoren/hangar-backup">Hangar Backup</a></h3>
+      <img src="https://img.shields.io/badge/early%20development-d29922?style=flat-square" alt="Early development">
+      <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS%20%C2%B7%20Docker-30363d?style=flat-square" alt="Windows, Linux, macOS and Docker">
+      <p>Backups of Windows, Linux and macOS computers to your own server in Docker. Full, incremental and differential backups with AES-encrypted storage and deduplication, restore of whole folders or single files from the web interface. A small agent on each computer is added in one step from the browser, keeps its own schedule and resumes interrupted runs.</p>
+      <sub>Rust · axum · SQLite · React 19 · TypeScript</sub>
+      <br><br>
+    </td>
+    <td width="50%" valign="top" align="center">
     </td>
   </tr>
 </table>
