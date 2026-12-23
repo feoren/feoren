@@ -65,7 +65,7 @@ Website: [hangar.feoren.com](https://hangar.feoren.com)
       <br>
       <a href="https://github.com/feoren/hangar-backup"><img src="assets/logos/hangar-backup.svg" width="96" height="96" alt="Hangar Backup logo"></a>
       <h3><a href="https://github.com/feoren/hangar-backup">Hangar Backup</a></h3>
-      <img src="https://img.shields.io/badge/early%20development-d29922?style=flat-square" alt="Early development">
+      <a href="https://github.com/feoren/hangar-backup/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar-backup?style=flat-square&label=beta&color=d29922" alt="Latest Hangar Backup beta release"></a>
       <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS%20%C2%B7%20Docker-30363d?style=flat-square" alt="Windows, Linux, macOS and Docker">
       <p>Backups of Windows, Linux and macOS computers to your own server in Docker. Full, incremental and differential backups with AES-encrypted storage and deduplication, restore of whole folders or single files from the web interface. A small agent on each computer is added in one step from the browser, keeps its own schedule and resumes interrupted runs.</p>
       <sub>Rust · axum · SQLite · React 19 · TypeScript</sub>
