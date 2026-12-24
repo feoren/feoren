@@ -3,9 +3,8 @@
 **Senior full-stack developer.** From code to infrastructure: development, servers,
 networking and IT security in one person, plus AI automation and local AI on my own hardware.
 
-20+ years in IT, 15+ of them building software. I build products alone from the first
-architecture sketch to running them in production. I build without frameworks whenever I can, and with my own hands from the server to
-the last pixel.
+20+ years in IT, 15+ of them building software. I take products from the first architecture sketch
+to production on my own, without frameworks whenever I can.
 
 ---
 
@@ -13,7 +12,6 @@ the last pixel.
 
 Desktop apps, a team server for working with AI coding agents and a self-hosted backup system,
 built to fit together. The desktop apps and Hangar Backup are open source under the MIT license.
-Website: [hangar.feoren.com](https://hangar.feoren.com)
 
 <table>
   <tr>
@@ -23,7 +21,7 @@ Website: [hangar.feoren.com](https://hangar.feoren.com)
       <h3><a href="https://github.com/feoren/hangar">Hangar</a></h3>
       <a href="https://github.com/feoren/hangar/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar?style=flat-square&label=beta&color=d29922" alt="Latest Hangar beta release"></a>
       <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Linux-30363d?style=flat-square" alt="Windows and Linux">
-      <p>Run AI coding agents as a team: see live which agent each teammate runs and which files it changes, reserve tasks, get warned before collisions and share end-to-end encrypted notes. Claude Code, Codex CLI, Gemini CLI and 20+ other agents in one window, each with the model and effort you pick, local models (also on another machine in your network) and OpenRouter included. Turn GitHub issues into worktree sessions and pull requests, hand over to another agent when a usage limit runs out, open notes in Hangar Note and explore your project as a living 3D brain. Split view, saved work states, twelve themes, signed auto-updates and 12 languages.</p>
+      <p>Run AI coding agents as a team, all in one window: Claude Code, Codex CLI, Gemini CLI and 20+ others, with cloud or local models. See live who works on which files, get warned before agents collide, and turn GitHub issues into pull requests.</p>
       <sub>Rust · Tauri 2 · React · TypeScript · xterm.js</sub>
       <br><br>
     </td>
@@ -33,7 +31,7 @@ Website: [hangar.feoren.com](https://hangar.feoren.com)
       <h3><a href="https://github.com/feoren/hangar-server">Hangar Server</a></h3>
       <a href="https://github.com/feoren/hangar-server/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar-server?style=flat-square&label=beta&color=d29922" alt="Latest Hangar Server beta release"></a>
       <img src="https://img.shields.io/badge/Linux%20%C2%B7%20Docker%20%C2%B7%20Unraid-30363d?style=flat-square" alt="Linux, Docker and Unraid">
-      <p>The team server behind Hangar: relays live presence, task reservations, file claims, shared notes and decisions between AI coding agents and their teammates, end-to-end encrypted, so the server holds no keys. Install it on a Linux server with one command and HTTPS, as a Docker Compose or Portainer stack, from an Unraid template or as a Docker image behind your own reverse proxy; 1 GB of memory is enough, and it is free for one person.</p>
+      <p>The team server behind Hangar: connects AI coding agents and their teammates across computers. Everything shared is end-to-end encrypted, so the server holds no keys. Installed with one command and free for one person.</p>
       <sub>Rust · axum · SQLite · Docker</sub>
       <br><br>
     </td>
@@ -45,7 +43,7 @@ Website: [hangar.feoren.com](https://hangar.feoren.com)
       <h3><a href="https://github.com/feoren/hangar-note">Hangar Note</a></h3>
       <a href="https://github.com/feoren/hangar-note/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar-note?style=flat-square&label=beta&color=d29922" alt="Latest Hangar Note beta release"></a>
       <img src="https://img.shields.io/badge/Windows-30363d?style=flat-square" alt="Windows">
-      <p>Hangar's notes in their own app: private, project and encrypted shared project notes (for you alone or your team through Hangar) in live-styled Markdown, with images, your own colors and fonts, freely placed cards, categories, backlinks, syntax-colored code, earlier versions, a note per Git branch and a filtered search from anywhere. Import a Markdown folder such as an Obsidian vault or your Windows Sticky Notes, and send any note to the desktop as a sticky note or to an agent session in Hangar.</p>
+      <p>Hangar's notes in their own app: private notes and end-to-end encrypted team notes in Markdown. Put any note on the desktop as a sticky note, find it from anywhere, or send it to an agent session in Hangar.</p>
       <sub>Rust · Tauri 2 · React · TypeScript · CodeMirror 6</sub>
       <br><br>
     </td>
@@ -55,7 +53,7 @@ Website: [hangar.feoren.com](https://hangar.feoren.com)
       <h3><a href="https://github.com/feoren/hangar-drive">Hangar Drive</a></h3>
       <a href="https://github.com/feoren/hangar-drive/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar-drive?style=flat-square&label=beta&color=d29922" alt="Latest Hangar Drive beta release"></a>
       <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Docker-30363d?style=flat-square" alt="Windows and Docker">
-      <p>End-to-end encrypted file sync with a Windows app and a server you host yourself with Docker: files are encrypted on the device before they leave, and the server keeps earlier versions and a trash for 30 days. Build output such as node_modules can be left out per device, files that suddenly look encrypted (ransomware) are held back instead of uploaded, and a Git repository's <code>.git</code> directory is never synced. Reach earlier versions with a right-click in Explorer and compare two versions of a file side by side.</p>
+      <p>File sync through a server you host yourself. Files are encrypted on your device before they leave, so only your devices can read them. Earlier versions and deleted files stay available for 30 days.</p>
       <sub>Rust · Tauri 2 · axum · SQLite · React · TypeScript · Docker</sub>
       <br><br>
     </td>
@@ -67,11 +65,17 @@ Website: [hangar.feoren.com](https://hangar.feoren.com)
       <h3><a href="https://github.com/feoren/hangar-backup">Hangar Backup</a></h3>
       <a href="https://github.com/feoren/hangar-backup/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar-backup?style=flat-square&label=beta&color=d29922" alt="Latest Hangar Backup beta release"></a>
       <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS%20%C2%B7%20Docker-30363d?style=flat-square" alt="Windows, Linux, macOS and Docker">
-      <p>Backups of Windows, Linux and macOS computers to your own server in Docker. Full, incremental and differential backups with AES-encrypted storage and deduplication, restore of whole folders or single files from the web interface. A small agent on each computer is added in one step from the browser, keeps its own schedule and resumes interrupted runs.</p>
+      <p>Backups of all your computers on your own server, managed from one web page. Full, incremental and differential, encrypted and deduplicated, with restore of whole folders or single files.</p>
       <sub>Rust · axum · SQLite · React 19 · TypeScript</sub>
       <br><br>
     </td>
     <td width="50%" valign="top" align="center">
+      <br>
+      <a href="https://hangar.feoren.com"><img src="assets/logos/hangar.svg" width="96" height="96" alt="Hangar logo"></a>
+      <h3><a href="https://hangar.feoren.com">hangar.feoren.com</a></h3>
+      <img src="https://img.shields.io/badge/live-2ea043?style=flat-square" alt="Live">
+      <p>The home of the Hangar family: what each product does, how they work together, and what is new in every release.</p>
+      <br><br>
     </td>
   </tr>
 </table>
@@ -130,27 +134,19 @@ Built and run by me, from the server to the last pixel.
 ### 🧰 Skills
 
 **Languages and frameworks**
-Rust · PHP · TypeScript · JavaScript · SQL · Python · HTML · CSS / SCSS · React · Vue.js · Laravel ·
-Tauri · Tailwind CSS · Bootstrap
+Rust · PHP · TypeScript · SQL · Python · React · Tauri · Laravel · Tailwind CSS
 
 **Data and APIs**
-MariaDB / MySQL (schema design, indexing, query tuning) · REST · SOAP · OAuth 2.0 / OIDC ·
-WebAuthn · Stripe · Web Push
+MariaDB / MySQL · SQLite · REST · OAuth 2.0 / OIDC · WebAuthn · Stripe
 
-**Infrastructure and operations**
-Linux · Windows Server (AD, DNS) · Nginx · Apache · Docker · Proxmox · Unraid · Plesk · Git ·
-CI/CD with GitHub Actions · backup and recovery · mail and web servers · monitoring
+**Infrastructure**
+Linux · Windows Server · Docker · Nginx · Proxmox · GitHub Actions · Microsoft 365
 
 **Security**
-Firewalls · VPN · TLS · SSH · OWASP · PCI DSS · Wazuh · CSP and security headers · passkeys and MFA ·
-incident and risk management
-
-**Cloud and workplace**
-Microsoft 365 administration: Entra ID, Exchange, SharePoint, Teams
+OWASP · PCI DSS · Wazuh · firewalls and VPN · TLS · passkeys and MFA
 
 **AI and automation**
-Claude Code with role agents and LLM-maintained project wikis · local LLMs with Ollama · LLM
-integration and AI APIs · n8n workflow automation · prompt engineering
+Claude Code with role agents · local LLMs with Ollama · LLM integration · n8n
 
 ---
 
