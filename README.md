@@ -71,7 +71,7 @@ built to fit together. The desktop apps and Hangar Backup are open source under 
     </td>
     <td width="50%" valign="top" align="center">
       <br>
-      <a href="https://hangar.feoren.com"><img src="assets/logos/hangar.svg" width="96" height="96" alt="Hangar logo"></a>
+      <a href="https://hangar.feoren.com"><img src="assets/logos/hangar-family.svg" width="96" height="96" alt="Hangar family logo"></a>
       <h3><a href="https://hangar.feoren.com">hangar.feoren.com</a></h3>
       <img src="https://img.shields.io/badge/live-2ea043?style=flat-square" alt="Live">
       <p>The home of the Hangar family: what each product does, how they work together, and what is new in every release.</p>
