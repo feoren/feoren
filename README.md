@@ -27,9 +27,9 @@ built to fit together. The desktop apps and Hangar Backup are open source under 
     </td>
     <td width="50%" valign="top" align="center">
       <br>
-      <a href="https://github.com/feoren/hangar-server"><img src="assets/logos/hangar-server.svg" width="96" height="96" alt="Hangar Server logo"></a>
-      <h3><a href="https://github.com/feoren/hangar-server">Hangar Server</a></h3>
-      <a href="https://github.com/feoren/hangar-server/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar-server?style=flat-square&label=beta&color=d29922" alt="Latest Hangar Server beta release"></a>
+      <a href="https://github.com/feoren/hangar-team-server"><img src="assets/logos/hangar-server.svg" width="96" height="96" alt="Hangar Team Server logo"></a>
+      <h3><a href="https://github.com/feoren/hangar-team-server">Hangar Team Server</a></h3>
+      <a href="https://github.com/feoren/hangar-team-server/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar-team-server?style=flat-square&label=beta&color=d29922" alt="Latest Hangar Team Server beta release"></a>
       <img src="https://img.shields.io/badge/Linux%20%C2%B7%20Docker%20%C2%B7%20Unraid-30363d?style=flat-square" alt="Linux, Docker and Unraid">
       <p>The team server behind Hangar: connects AI coding agents and their teammates across computers. Everything shared is end-to-end encrypted, so the server holds no keys. Installed with one command and free for one person.</p>
       <sub>Rust · axum · SQLite · Docker</sub>
