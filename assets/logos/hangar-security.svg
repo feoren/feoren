@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Hangar Security</title>
+  <rect width="256" height="256" rx="56" fill="#141a24" />
+  <path d="M40 72L80 58H202L216 72V94H80V112H202L216 126V186L202 200H40V164H176V148H54L40 134Z" fill="#ff7ad1" />
+  <path d="M104 121H144V139H104Z" fill="#f2e3c6" />
+</svg>

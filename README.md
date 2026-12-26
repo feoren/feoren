@@ -65,11 +65,23 @@ built to fit together. The desktop apps and Hangar Backup are open source under 
       <h3><a href="https://github.com/feoren/hangar-backup">Hangar Backup</a></h3>
       <a href="https://github.com/feoren/hangar-backup/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar-backup?style=flat-square&label=beta&color=d29922" alt="Latest Hangar Backup beta release"></a>
       <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS%20%C2%B7%20Docker-30363d?style=flat-square" alt="Windows, Linux, macOS and Docker">
-      <p>Backups of all your computers on your own server, managed from one web page. Full, incremental and differential, encrypted and deduplicated, with restore of whole folders or single files.</p>
+      <p>Backups of all your computers on your own server, managed from one web page. Full, incremental and differential, encrypted and deduplicated. Restore single files, whole folders or, on Windows and Linux, a complete disk with a rescue stick.</p>
       <sub>Rust · axum · SQLite · React 19 · TypeScript</sub>
       <br><br>
     </td>
     <td width="50%" valign="top" align="center">
+      <br>
+      <a href="https://github.com/feoren/hangar-security"><img src="assets/logos/hangar-security.svg" width="96" height="96" alt="Hangar Security logo"></a>
+      <h3><a href="https://github.com/feoren/hangar-security">Hangar Security</a></h3>
+      <img src="https://img.shields.io/badge/in%20development-d29922?style=flat-square" alt="In development">
+      <img src="https://img.shields.io/badge/Windows%20first-30363d?style=flat-square" alt="Windows first">
+      <p>A desktop firewall for AI agents and developers. It is going to show which agent on your computer connects where, and let you block it with a click. In development: there is no release or download yet, and the current code does not watch or block anything.</p>
+      <sub>Rust · Tauri 2 · React 19 · TypeScript</sub>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top" align="center">
       <br>
       <a href="https://hangar.feoren.com"><img src="assets/logos/hangar-family.svg" width="96" height="96" alt="Hangar family logo"></a>
       <h3><a href="https://hangar.feoren.com">hangar.feoren.com</a></h3>
