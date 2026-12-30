@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Hangar Launcher</title>
+  <rect width="256" height="256" rx="56" fill="#141a24" />
+  <path d="M40 72L80 58V160H216V186L202 200H40Z" fill="#b6e354" />
+  <path d="M104 124H144V142H104Z" fill="#f2e3c6" />
+</svg>
