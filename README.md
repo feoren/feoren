@@ -81,7 +81,17 @@ built to fit together.
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top" align="center">
+    <td width="50%" valign="top" align="center">
+      <br>
+      <a href="https://www.hangarverse.com/download"><img src="assets/logos/hangar-launcher.svg" width="96" height="96" alt="Hangar Launcher logo"></a>
+      <h3><a href="https://www.hangarverse.com/download">Hangar Launcher</a></h3>
+      <a href="https://www.hangarverse.com/changelog"><img src="https://img.shields.io/badge/beta-d29922?style=flat-square" alt="Hangar Launcher is in beta"></a>
+      <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Linux-30363d?style=flat-square" alt="Windows and Linux">
+      <p>Hangar, Hangar Note and Hangar Drive in one small window: install, start, update and uninstall them. It checks the signature of every app before it installs it, and updates only when you click.</p>
+      <sub>Rust · Tauri 2 · React 19 · TypeScript</sub>
+      <br><br>
+    </td>
+    <td width="50%" valign="top" align="center">
       <br>
       <a href="https://www.hangarverse.com"><img src="assets/logos/hangar-family.svg" width="96" height="96" alt="Hangar family logo"></a>
       <h3><a href="https://www.hangarverse.com">www.hangarverse.com</a></h3>
