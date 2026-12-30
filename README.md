@@ -11,15 +11,15 @@ to production on my own, without frameworks whenever I can.
 ### 🛩️ The Hangar family
 
 Desktop apps, a team server for working with AI coding agents and a self-hosted backup system,
-built to fit together. The desktop apps and Hangar Backup are open source under the MIT license.
+built to fit together.
 
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
       <br>
-      <a href="https://github.com/feoren/hangar"><img src="assets/logos/hangar.svg" width="96" height="96" alt="Hangar logo"></a>
-      <h3><a href="https://github.com/feoren/hangar">Hangar</a></h3>
-      <a href="https://github.com/feoren/hangar/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar?style=flat-square&label=beta&color=d29922" alt="Latest Hangar beta release"></a>
+      <a href="https://www.hangarverse.com/hangar"><img src="assets/logos/hangar.svg" width="96" height="96" alt="Hangar logo"></a>
+      <h3><a href="https://www.hangarverse.com/hangar">Hangar</a></h3>
+      <a href="https://www.hangarverse.com/changelog"><img src="https://img.shields.io/badge/beta-d29922?style=flat-square" alt="Hangar is in beta"></a>
       <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Linux-30363d?style=flat-square" alt="Windows and Linux">
       <p>Run AI coding agents as a team, all in one window: Claude Code, Codex CLI, Gemini CLI and 20+ others, with cloud or local models. See live who works on which files, get warned before agents collide, and turn GitHub issues into pull requests.</p>
       <sub>Rust · Tauri 2 · React · TypeScript · xterm.js</sub>
@@ -27,9 +27,9 @@ built to fit together. The desktop apps and Hangar Backup are open source under 
     </td>
     <td width="50%" valign="top" align="center">
       <br>
-      <a href="https://github.com/feoren/hangar-team-server"><img src="assets/logos/hangar-server.svg" width="96" height="96" alt="Hangar Team Server logo"></a>
-      <h3><a href="https://github.com/feoren/hangar-team-server">Hangar Team Server</a></h3>
-      <a href="https://github.com/feoren/hangar-team-server/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar-team-server?style=flat-square&label=beta&color=d29922" alt="Latest Hangar Team Server beta release"></a>
+      <a href="https://www.hangarverse.com/products/team-server"><img src="assets/logos/hangar-server.svg" width="96" height="96" alt="Hangar Team Server logo"></a>
+      <h3><a href="https://www.hangarverse.com/products/team-server">Hangar Team Server</a></h3>
+      <a href="https://www.hangarverse.com/changelog"><img src="https://img.shields.io/badge/beta-d29922?style=flat-square" alt="Hangar Team Server is in beta"></a>
       <img src="https://img.shields.io/badge/Linux%20%C2%B7%20Docker%20%C2%B7%20Unraid-30363d?style=flat-square" alt="Linux, Docker and Unraid">
       <p>The team server behind Hangar: connects AI coding agents and their teammates across computers. Everything shared is end-to-end encrypted, so the server holds no keys. Installed with one command and free for one person.</p>
       <sub>Rust · axum · SQLite · Docker</sub>
@@ -39,9 +39,9 @@ built to fit together. The desktop apps and Hangar Backup are open source under 
   <tr>
     <td width="50%" valign="top" align="center">
       <br>
-      <a href="https://github.com/feoren/hangar-note"><img src="assets/logos/hangar-note.svg" width="96" height="96" alt="Hangar Note logo"></a>
-      <h3><a href="https://github.com/feoren/hangar-note">Hangar Note</a></h3>
-      <a href="https://github.com/feoren/hangar-note/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar-note?style=flat-square&label=beta&color=d29922" alt="Latest Hangar Note beta release"></a>
+      <a href="https://www.hangarverse.com/products/note"><img src="assets/logos/hangar-note.svg" width="96" height="96" alt="Hangar Note logo"></a>
+      <h3><a href="https://www.hangarverse.com/products/note">Hangar Note</a></h3>
+      <a href="https://www.hangarverse.com/changelog"><img src="https://img.shields.io/badge/beta-d29922?style=flat-square" alt="Hangar Note is in beta"></a>
       <img src="https://img.shields.io/badge/Windows-30363d?style=flat-square" alt="Windows">
       <p>Hangar's notes in their own app: private notes and end-to-end encrypted team notes in Markdown. Put any note on the desktop as a sticky note, find it from anywhere, or send it to an agent session in Hangar.</p>
       <sub>Rust · Tauri 2 · React · TypeScript · CodeMirror 6</sub>
@@ -49,9 +49,9 @@ built to fit together. The desktop apps and Hangar Backup are open source under 
     </td>
     <td width="50%" valign="top" align="center">
       <br>
-      <a href="https://github.com/feoren/hangar-drive"><img src="assets/logos/hangar-drive.svg" width="96" height="96" alt="Hangar Drive logo"></a>
-      <h3><a href="https://github.com/feoren/hangar-drive">Hangar Drive</a></h3>
-      <a href="https://github.com/feoren/hangar-drive/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar-drive?style=flat-square&label=beta&color=d29922" alt="Latest Hangar Drive beta release"></a>
+      <a href="https://www.hangarverse.com/products/drive"><img src="assets/logos/hangar-drive.svg" width="96" height="96" alt="Hangar Drive logo"></a>
+      <h3><a href="https://www.hangarverse.com/products/drive">Hangar Drive</a></h3>
+      <a href="https://www.hangarverse.com/changelog"><img src="https://img.shields.io/badge/beta-d29922?style=flat-square" alt="Hangar Drive is in beta"></a>
       <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Docker-30363d?style=flat-square" alt="Windows and Docker">
       <p>File sync through a server you host yourself. Files are encrypted on your device before they leave, so only your devices can read them. Earlier versions and deleted files stay available for 30 days.</p>
       <sub>Rust · Tauri 2 · axum · SQLite · React · TypeScript · Docker</sub>
@@ -61,9 +61,9 @@ built to fit together. The desktop apps and Hangar Backup are open source under 
   <tr>
     <td width="50%" valign="top" align="center">
       <br>
-      <a href="https://github.com/feoren/hangar-backup"><img src="assets/logos/hangar-backup.svg" width="96" height="96" alt="Hangar Backup logo"></a>
-      <h3><a href="https://github.com/feoren/hangar-backup">Hangar Backup</a></h3>
-      <a href="https://github.com/feoren/hangar-backup/releases/latest"><img src="https://img.shields.io/github/v/release/feoren/hangar-backup?style=flat-square&label=beta&color=d29922" alt="Latest Hangar Backup beta release"></a>
+      <a href="https://www.hangarverse.com/products/backup"><img src="assets/logos/hangar-backup.svg" width="96" height="96" alt="Hangar Backup logo"></a>
+      <h3><a href="https://www.hangarverse.com/products/backup">Hangar Backup</a></h3>
+      <a href="https://www.hangarverse.com/changelog"><img src="https://img.shields.io/badge/beta-d29922?style=flat-square" alt="Hangar Backup is in beta"></a>
       <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS%20%C2%B7%20Docker-30363d?style=flat-square" alt="Windows, Linux, macOS and Docker">
       <p>Backups of all your computers on your own server, managed from one web page. Full, incremental and differential, encrypted and deduplicated. Restore single files, whole folders or, on Windows and Linux, a complete disk with a rescue stick.</p>
       <sub>Rust · axum · SQLite · React 19 · TypeScript</sub>
@@ -71,8 +71,8 @@ built to fit together. The desktop apps and Hangar Backup are open source under 
     </td>
     <td width="50%" valign="top" align="center">
       <br>
-      <a href="https://github.com/feoren/hangar-security"><img src="assets/logos/hangar-security.svg" width="96" height="96" alt="Hangar Security logo"></a>
-      <h3><a href="https://github.com/feoren/hangar-security">Hangar Security</a></h3>
+      <img src="assets/logos/hangar-security.svg" width="96" height="96" alt="Hangar Security logo">
+      <h3>Hangar Security</h3>
       <img src="https://img.shields.io/badge/in%20development-d29922?style=flat-square" alt="In development">
       <img src="https://img.shields.io/badge/Windows%20first-30363d?style=flat-square" alt="Windows first">
       <p>A desktop firewall for AI agents and developers. It is going to show which agent on your computer connects where, and let you block it with a click. In development: there is no release or download yet, and the current code does not watch or block anything.</p>
@@ -83,8 +83,8 @@ built to fit together. The desktop apps and Hangar Backup are open source under 
   <tr>
     <td colspan="2" valign="top" align="center">
       <br>
-      <a href="https://hangar.feoren.com"><img src="assets/logos/hangar-family.svg" width="96" height="96" alt="Hangar family logo"></a>
-      <h3><a href="https://hangar.feoren.com">hangar.feoren.com</a></h3>
+      <a href="https://www.hangarverse.com"><img src="assets/logos/hangar-family.svg" width="96" height="96" alt="Hangar family logo"></a>
+      <h3><a href="https://www.hangarverse.com">www.hangarverse.com</a></h3>
       <img src="https://img.shields.io/badge/live-2ea043?style=flat-square" alt="Live">
       <p>The home of the Hangar family: what each product does, how they work together, and what is new in every release.</p>
       <br><br>
